@@ -37,7 +37,7 @@ generiska ramverk den bygger på.
 ### RTFKB-FR-02 — Registrera kompletterande uppgifter
 
 - **RTFKB-FR-02.1** BFF:n ska ta emot både personnummer och avsikt från frontend och validera
-  att båda är angivna innan vidare behandling, enligt regeltjänstens OpenAPI-kontrakt.
+  att båda är angivna innan vidare behandling, enligt BFF:ns OpenAPI-kontrakt.
 - **RTFKB-FR-02.2** BFF:n ska skicka de registrerade uppgifterna till bakomliggande regeltjänst.
 - **RTFKB-FR-02.3** Registrering och slutförande ska vara separata anrop, så att frontend kan
   spara uppgifter utan att samtidigt slutföra kompletteringen.
@@ -93,7 +93,7 @@ generiska ramverk den bygger på.
 
 | API | Målgrupp | Specifikationsartefakt |
 |---|---|---|
-| RTF Manuell Komplettering BFF REST-API | RTF Manuell Komplettering Frontend | Ingen dedikerad BFF-specifikation |
+| RTF Manuell Komplettering BFF REST-API | RTF Manuell Komplettering Frontend | `rimfrost-regel-rtf-manuell-komplettering-bff-openapi` |
 | RTF Manuell Komplettering-regeltjänstens API | Denna BFF | `rimfrost-regel-rtf-manuell-komplettering-openapi` |
 | Gemensamma OUL-ändpunkter | Denna BFF | `rimfrost-framework-regel-oul-openapi` |
 
