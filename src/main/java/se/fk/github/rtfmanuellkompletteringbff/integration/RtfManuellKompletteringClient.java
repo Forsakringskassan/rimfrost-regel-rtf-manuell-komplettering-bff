@@ -7,6 +7,8 @@ import se.fk.github.rtfmanuellkompletteringbff.model.BackendGetResponse;
 import se.fk.rimfrost.framework.regel.oul.jaxrsspec.controllers.generatedsource.model.GetUtokadUppgiftsbeskrivningResponse;
 import se.fk.rimfrost.regel.rtf.manuell.komplettering.jaxrsspec.controllers.generatedsource.model.RtfKompletteringData;
 
+import java.util.UUID;
+
 // The incoming Authorization header is added to every call by rimfrost-framework-bff.
 @RegisterRestClient(configKey = "backend")
 @Produces(MediaType.APPLICATION_JSON)
@@ -16,12 +18,12 @@ public interface RtfManuellKompletteringClient
    /** Hämtar kompletteringsdata inkl. informationsaccess-wrapper (RTFKB-FR-05). */
    @GET
    @Path("/{handlaggningId}")
-   BackendGetResponse getKomplettering(@PathParam("handlaggningId") String handlaggningId);
+   BackendGetResponse getKomplettering(@PathParam("handlaggningId") UUID handlaggningId);
 
    @PATCH
    @Path("/{handlaggningId}")
    void patchKomplettering(
-         @PathParam("handlaggningId") String handlaggningId,
+         @PathParam("handlaggningId") UUID handlaggningId,
          RtfKompletteringData body);
 
    // The backend answers 204 on success, and 409 (correlation state already cleared by timeout)
@@ -29,7 +31,7 @@ public interface RtfManuellKompletteringClient
    // reach it unchanged via the framework's GlobalExceptionMapper, which passes upstream statuses through.
    @POST
    @Path("/{handlaggningId}/done")
-   void kompletteringDone(@PathParam("handlaggningId") String handlaggningId);
+   void kompletteringDone(@PathParam("handlaggningId") UUID handlaggningId);
 
    @GET
    @Path("/utokadUppgiftsbeskrivning")

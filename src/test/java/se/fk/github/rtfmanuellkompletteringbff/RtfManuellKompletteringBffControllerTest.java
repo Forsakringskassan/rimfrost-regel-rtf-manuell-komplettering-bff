@@ -250,12 +250,38 @@ class RtfManuellKompletteringBffControllerTest
    }
 
    @Test
+   void patchKomplettering_returns400_whenPersonnummerIsNull()
+   {
+      given()
+            .contentType(ContentType.JSON)
+            .header("Authorization", "Bearer test-token")
+            .body("{\"avsikt\": \"Ansöka om VAB\", \"personnummer\": null}")
+            .when()
+            .patch("/api/" + TEST_ID + "/komplettering")
+            .then()
+            .statusCode(400);
+   }
+
+   @Test
    void patchKomplettering_returns400_whenAvsiktIsMissing()
    {
       given()
             .contentType(ContentType.JSON)
             .header("Authorization", "Bearer test-token")
             .body("{\"personnummer\": \"910101-1234\"}")
+            .when()
+            .patch("/api/" + TEST_ID + "/komplettering")
+            .then()
+            .statusCode(400);
+   }
+
+   @Test
+   void patchKomplettering_returns400_whenAvsiktIsNull()
+   {
+      given()
+            .contentType(ContentType.JSON)
+            .header("Authorization", "Bearer test-token")
+            .body("{\"personnummer\": \"910101-1234\", \"avsikt\": null}")
             .when()
             .patch("/api/" + TEST_ID + "/komplettering")
             .then()
