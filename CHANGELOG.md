@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering-bff.
 
+## 0.1.0 (2026-12-07)
+
+### Features
+
+-  Use openapi from rimfrost-regel-rtf-manuell-komplettering-bff-openapi ([e9744](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/e97449c1e2a5505) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([673d9](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/673d95d6038c728) renovate[bot])  
 ## 0.0.4 (2026-11-24)
 
 ### Bug Fixes
