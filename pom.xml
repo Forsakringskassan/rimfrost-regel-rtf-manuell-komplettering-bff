@@ -85,7 +85,7 @@
     <dependency>
       <groupId>se.fk.rimfrost.regel.rtf.manuell.komplettering.bff</groupId>
       <artifactId>rimfrost-regel-rtf-manuell-komplettering-bff-openapi-jaxrs-spec</artifactId>
-      <version>0.1.0</version>
+      <version>0.2.0</version>
     </dependency>
 
   </dependencies>
