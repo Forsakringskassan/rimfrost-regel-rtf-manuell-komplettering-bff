@@ -2,6 +2,21 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering-bff.
 
+## 0.2.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([c3039](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/c3039d5b99af973) Ulf Slunga)  
+-  lägg till dep-check workflow för interna beroenden ([8796d](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/8796d0b6406bb6b) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.framework.bff:rimfrost-framework-bff to v0.0.5 ([26689](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/266895ccbb5c0e9) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([a59b3](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/a59b349e81e79d5) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([d5abc](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/d5abc0d8580b134) renovate[bot])  
 ## 0.1.0 (2026-12-07)
 
 ### Features
