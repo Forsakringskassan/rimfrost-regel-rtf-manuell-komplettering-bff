@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-rtf-manuell-komplettering-bff.
 
+## 0.2.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-bff to 0.1.0 and bff-openapi-jaxrs-spec to 0.2.1 ([b2fe8](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-komplettering-bff/commit/b2fe8efc7f5ba42) Ulf Slunga)  
+
 ## 0.2.0 (2026-12-29)
 
 ### Features
